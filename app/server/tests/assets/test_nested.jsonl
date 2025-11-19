@@ -1,0 +1,4 @@
+{"id": 1, "user": {"name": "Alice", "email": "alice@example.com", "address": {"city": "NYC", "zipcode": "10001"}}, "tags": ["python", "data", "sql"], "orders": [{"id": 101, "amount": 50.5}, {"id": 102, "amount": 75.25}]}
+{"id": 2, "user": {"name": "Bob", "email": "bob@example.com", "address": {"city": "LA", "zipcode": "90001", "country": "USA"}}, "tags": ["javascript", "frontend"], "premium": true}
+{"id": 3, "user": {"name": "Charlie", "address": {"city": "Chicago"}}, "tags": ["go", "backend", "api", "microservices"], "metadata": {"created": "2024-01-15", "source": "import"}}
+{"id": 4, "user": {"name": "Diana", "email": "diana@example.com"}, "orders": [{"id": 201, "amount": 100.0, "status": "completed"}], "active": false}
